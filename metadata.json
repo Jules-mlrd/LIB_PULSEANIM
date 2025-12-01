@@ -1,0 +1,5 @@
+{
+  "name": "PulseAnime Library",
+  "description": "Bibliothèque de scènes et générateur de concepts assisté par IA pour le projet PulseAnime.",
+  "requestFramePermissions": []
+}
