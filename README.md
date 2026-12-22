@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# PulseAnime Library · prototype
 
-# Run and deploy your AI Studio app
+> **Archived prototype.** An early mock-up of a sketch library for PulseAnime, my real-time audio-reactive
+> visualisation project ([live demo](https://pulse-anime-demo.vercel.app/)). It is kept as a record and is no longer
+> developed.
 
-This contains everything you need to run your app locally.
+![PulseAnime sketch library prototype](.github/assets/screenshot.jpg)
 
-View your app in AI Studio: https://ai.studio/apps/drive/1TTka7-3g6p-xbYUmOQF-uMENjEWAv8h9
+The idea was a catalogue of visual scenes (shaders, particles, 2D and 3D sketches) that could be browsed, filtered
+and previewed before being plugged into PulseAnime.
 
-## Run Locally
+## What the prototype does
 
-**Prerequisites:**  Node.js
+- A library page with filters (2D, 3D, particles, shader), a search field and scene cards.
+- A full-screen preview of a scene rendered live with p5.js in WebGL mode.
+- The catalogue is **mock data** with a single entry, `Shaders_0417_2024`, credited to its author
+  SamuelYAN; its shader here is a simplified placeholder.
 
+## Run it
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npx vite        # http://localhost:5173
+```
+
+Stack: React 19, TypeScript, Vite, p5.js (react-p5), lucide-react.
+
+<details>
+<summary>🇫🇷 En bref</summary>
+
+Prototype archivé d'une bibliothèque de scènes visuelles pour PulseAnime, mon projet de visualisation audio-réactive
+en temps réel. Page de catalogue avec filtres, recherche et aperçu en direct d'une scène p5.js. Les données sont
+fictives : une seule scène, créditée à son auteur.
+
+</details>
