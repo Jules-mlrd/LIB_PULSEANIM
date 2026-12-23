@@ -4,7 +4,7 @@
 > visualisation project ([live demo](https://pulse-anime-demo.vercel.app/)). It is kept as a record and is no longer
 > developed.
 
-![PulseAnime sketch library prototype](.github/assets/screenshot.jpg)
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/screenshot-dark.webp"><img src=".github/assets/screenshot-light.webp" alt="PulseAnime sketch library prototype"></picture>
 
 The idea was a catalogue of visual scenes (shaders, particles, 2D and 3D sketches) that could be browsed, filtered
 and previewed before being plugged into PulseAnime.
